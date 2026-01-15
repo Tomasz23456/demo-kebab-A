@@ -1,13 +1,19 @@
+// Plik: src/components/footer.tsx
+
 "use client"
 
 import Link from "next/link"
 import { MapPin, Phone, Clock, Mail, UtensilsCrossed } from "lucide-react"
 import { useAuth } from "@/contexts/auth-context"
 import { menuCategories } from "@/app/menu/menu-data"
+import { RESTAURANT_CONFIG } from "@/config/restaurant" // Importuj RESTAURANT_CONFIG
+
+const [restaurantNamePart1, restaurantNamePart2] = RESTAURANT_CONFIG.name.split(" ")
 
 const menuLinks = [
   { href: "/menu", label: "Zobacz pełne menu" },
-  ...menuCategories.map((cat) => ({ href: `/zamowienie/${cat.id}`, label: cat.name })),
+  // Zmieniono "/zamowienie" na "/menu" dla spójności z typową nawigacją menu
+  ...menuCategories.map((cat) => ({ href: `/menu/${cat.id}`, label: cat.name })),
 ]
 
 const infoLinks = [
@@ -29,11 +35,11 @@ export function Footer() {
             <Link href="/" className="flex items-center space-x-2 group">
               <UtensilsCrossed className="h-6 w-6 text-accent group-hover:scale-110 transition-transform" />
               <div className="text-xl font-bold tracking-tight">
-                Kebab <span className="text-accent">House</span>
+                {restaurantNamePart1} <span className="text-accent">{restaurantNamePart2}</span>
               </div>
             </Link>
             <p className="text-sm text-muted-foreground text-pretty">
-              Najlepszy kebab w mieście. Świeże składniki, własne sosy i pasja w każdym kęsie.
+              Najlepsza amerykańska pizza w mieście! Świeże składniki, autentyczne receptury i pasja w każdym kawałku.
             </p>
           </div>
 
@@ -95,25 +101,25 @@ export function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 text-accent mt-1 flex-shrink-0" />
                 <div className="text-sm text-muted-foreground">
-                  <p>ul. Przykładowa 123</p>
-                  <p>00-001 Warszawa, Polska</p>
+                  <p>ul. Sosnowa 15</p>
+                  <p>01-234 Warszawa, Polska</p>
                 </div>
               </div>
 
               <div className="flex items-start gap-3">
                 <Phone className="h-4 w-4 text-accent mt-1 flex-shrink-0" />
-                <a href="tel:+48123456789" className="text-sm text-muted-foreground hover:text-accent transition-colors">
-                  +48 123 456 789
+                <a href="tel:+48789123456" className="text-sm text-muted-foreground hover:text-accent transition-colors">
+                  +48 789 123 456
                 </a>
               </div>
 
               <div className="flex items-start gap-3">
                 <Mail className="h-4 w-4 text-accent mt-1 flex-shrink-0" />
                 <a
-                  href="mailto:kontakt@kebabhouse.pl"
+                  href="mailto:kontakt@pizzaparadiso.pl"
                   className="text-sm text-muted-foreground hover:text-accent transition-colors"
                 >
-                  kontakt@kebabhouse.pl
+                  kontakt@pizzaparadiso.pl
                 </a>
               </div>
 
@@ -132,7 +138,7 @@ export function Footer() {
         <div className="mt-12 pt-8 border-t border-border">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-muted-foreground text-center md:text-left">
-              © {new Date().getFullYear()} Kebab House. Wszelkie prawa zastrzeżone.
+              © {new Date().getFullYear()} {RESTAURANT_CONFIG.name}. Wszelkie prawa zastrzeżone.
             </p>
             <Link
               href="/polityka-prywatnosci"

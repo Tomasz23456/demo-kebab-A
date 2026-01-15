@@ -1,3 +1,5 @@
+// Plik: src/components/auth-sheet-content.tsx
+
 "use client"
 
 import { useState } from "react"
@@ -153,7 +155,7 @@ export function AuthSheetContent({ onClose }: { onClose: () => void }) {
       <div className="mt-6 p-4 bg-accent/10 border border-accent/20 rounded-md">
         <h3 className="font-semibold mb-2 text-sm">Korzyści z konta:</h3>
         <ul className="text-sm text-muted-foreground space-y-1">
-          <li>• Program lojalnościowy - 5-ty kebab gratis</li>
+          <li>• Program lojalnościowy - co 5. pizza gratis!</li>
           <li>• Ekskluzywne promocje i zniżki</li>
           <li>• Szybsze zamówienia</li>
         </ul>

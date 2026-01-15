@@ -1,14 +1,17 @@
+// Plik: src/components/navigation.tsx
+
 "use client"
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Menu, ShoppingCart, UtensilsCrossed, User, LogOut } from "lucide-react"
+import { Menu, ShoppingCart, Pizza, User, LogOut } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { useCart } from "@/contexts/cart-context"
 import { useAuth } from "@/contexts/auth-context"
 import { useState } from "react"
 import { AuthSheetContent } from "@/components/auth-sheet-content"
+import { RESTAURANT_CONFIG } from "@/config/restaurant" // Importuj RESTAURANT_CONFIG
 
 export function Navigation() {
   const pathname = usePathname()
@@ -16,6 +19,8 @@ export function Navigation() {
   const { user, logout } = useAuth()
   const [showAuthSheet, setShowAuthSheet] = useState(false)
   const totalItems = getTotalItems()
+
+  const [restaurantNamePart1, restaurantNamePart2] = RESTAURANT_CONFIG.name.split(" ")
 
   const links = [
     { href: "/", label: "Strona główna" },
@@ -34,10 +39,10 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto h-16 items-center px-2 sm:px-3 md:px-4">
         {/* Mobile Layout */}
         <div className="flex items-center justify-between h-full md:hidden w-full">
-          <Link href="/" className="flex items-center space-x-1.5 hover:opacity-80 transition-opacity flex-shrink-0 min-w-0">
-            <UtensilsCrossed className="h-5 w-5 sm:h-6 sm:w-6 text-accent flex-shrink-0" />
-            <div className="text-base sm:text-lg font-bold tracking-tight whitespace-nowrap">
-              Kebab <span className="text-accent">House</span>
+          <Link href="/" className="group flex items-center space-x-2 flex-shrink-0 min-w-0">
+            <Pizza className="h-6 w-6 text-accent transition-transform group-hover:rotate-12 group-hover:scale-110 flex-shrink-0" />
+            <div className="text-xl font-bold tracking-tighter whitespace-nowrap transition-colors group-hover:text-accent/90">
+              {restaurantNamePart1} <span className="text-accent">{restaurantNamePart2}</span>
             </div>
           </Link>
           <div className="flex items-center gap-1 flex-shrink-0">
@@ -116,10 +121,10 @@ export function Navigation() {
         <div className="hidden md:flex h-full items-center w-full">
           {/* Logo - Left Side */}
           <div className="flex justify-start min-w-0 flex-shrink-0">
-            <Link href="/" className="flex items-center space-x-1.5 md:space-x-2 hover:opacity-80 transition-opacity">
-              <UtensilsCrossed className="h-5 w-5 md:h-6 md:w-6 text-accent flex-shrink-0" />
-              <div className="text-lg md:text-xl lg:text-2xl font-bold tracking-tight whitespace-nowrap">
-                Kebab <span className="text-accent">House</span>
+            <Link href="/" className="group flex items-center space-x-2 md:space-x-3 transition-all duration-200">
+              <Pizza className="h-7 w-7 md:h-8 md:w-8 text-accent transition-transform group-hover:rotate-12 group-hover:scale-110 flex-shrink-0" />
+              <div className="text-xl md:text-2xl lg:text-3xl font-bold tracking-tighter whitespace-nowrap transition-colors group-hover:text-accent/90">
+                {restaurantNamePart1} <span className="text-accent">{restaurantNamePart2}</span>
               </div>
             </Link>
           </div>

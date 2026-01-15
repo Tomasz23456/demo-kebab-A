@@ -1,3 +1,5 @@
+// Plik: src/app/kontakt/page.tsx
+
 import { Navigation } from "@/components/navigation"
 import { Card, CardContent } from "@/components/ui/card"
 import { MapPin, Phone, Clock, Mail } from "lucide-react"
@@ -23,9 +25,9 @@ export default function KontaktPage() {
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Adres</h3>
                   <p className="text-muted-foreground text-pretty leading-relaxed">
-                    ul. Przykładowa 123
+                    ul. Sosnowa 15
                     <br />
-                    00-001 Warszawa
+                    01-234 Warszawa
                     <br />
                     Polska
                   </p>
@@ -43,7 +45,7 @@ export default function KontaktPage() {
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Telefon</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    +48 123 456 789
+                    +48 789 123 456
                     <br />
                     <span className="text-sm">Czynne w godzinach otwarcia</span>
                   </p>
@@ -79,7 +81,7 @@ export default function KontaktPage() {
                 <div>
                   <h3 className="font-semibold text-lg mb-2">Email</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    kontakt@kebabhouse.pl
+                    kontakt@pizzaparadiso.pl
                     <br />
                     <span className="text-sm">Odpowiadamy w ciągu 24h</span>
                   </p>
@@ -101,7 +103,7 @@ export default function KontaktPage() {
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 className="w-full h-full"
-                title="Mapa lokalizacji Kebab House"
+                title="Mapa lokalizacji Pizza Paradiso" // Zmieniono tytuł mapy
               />
             </div>
           </CardContent>

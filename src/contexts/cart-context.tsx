@@ -1,3 +1,5 @@
+// Plik: src/contexts/cart-context.tsx
+
 "use client"
 
 import React, { createContext, useContext, useState, ReactNode, useEffect } from "react"
@@ -28,7 +30,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   // Load cart from localStorage on mount
   useEffect(() => {
     try {
-      const stored = localStorage.getItem("kebab_house_cart")
+      const stored = localStorage.getItem("pizza_paradiso_cart") // Zmieniono nazwę klucza localStorage
       if (stored) {
         const parsed = JSON.parse(stored)
         if (Array.isArray(parsed)) {
@@ -43,7 +45,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   // Save cart to localStorage whenever it changes
   useEffect(() => {
     try {
-      localStorage.setItem("kebab_house_cart", JSON.stringify(cartItems))
+      localStorage.setItem("pizza_paradiso_cart", JSON.stringify(cartItems)) // Zmieniono nazwę klucza localStorage
     } catch (error) {
       console.warn("Failed to save cart to localStorage", error)
     }

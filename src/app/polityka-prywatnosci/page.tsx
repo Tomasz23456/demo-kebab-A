@@ -1,5 +1,8 @@
+// Plik: src/app/polityka-prywatnosci/page.tsx
+
 import { Navigation } from "@/components/navigation"
 import { Card, CardContent } from "@/components/ui/card"
+import { RESTAURANT_CONFIG } from "@/config/restaurant" // Importuj RESTAURANT_CONFIG
 
 export default function PolitykaPrywatnosciPage() {
   return (
@@ -18,15 +21,15 @@ export default function PolitykaPrywatnosciPage() {
                 <h2 className="text-2xl font-bold mb-4 text-balance">1. Informacje ogólne</h2>
                 <p className="text-muted-foreground leading-relaxed text-pretty">
                   Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony danych osobowych przekazanych
-                  przez Użytkowników w związku z korzystaniem z usług świadczonych przez Kebab House.
+                  przez Użytkowników w związku z korzystaniem z usług świadczonych przez {RESTAURANT_CONFIG.name}.
                 </p>
               </section>
 
               <section>
                 <h2 className="text-2xl font-bold mb-4 text-balance">2. Administrator danych</h2>
                 <p className="text-muted-foreground leading-relaxed text-pretty">
-                  Administratorem danych osobowych jest Kebab House, ul. Przykładowa 123, 00-001 Warszawa, Polska.
-                  Kontakt z Administratorem: kontakt@kebabhouse.pl
+                  Administratorem danych osobowych jest {RESTAURANT_CONFIG.name}, ul. Sosnowa 15, 01-234 Warszawa, Polska.
+                  Kontakt z Administratorem: kontakt@pizzaparadiso.pl
                 </p>
               </section>
 
@@ -91,7 +94,7 @@ export default function PolitykaPrywatnosciPage() {
               <section>
                 <h2 className="text-2xl font-bold mb-4 text-balance">10. Kontakt</h2>
                 <p className="text-muted-foreground leading-relaxed text-pretty">
-                  W przypadku pytań dotyczących przetwarzania danych osobowych prosimy o kontakt: kontakt@kebabhouse.pl
+                  W przypadku pytań dotyczących przetwarzania danych osobowych prosimy o kontakt: kontakt@pizzaparadiso.pl
                 </p>
               </section>
             </CardContent>

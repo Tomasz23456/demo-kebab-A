@@ -1,3 +1,5 @@
+/* Plik: src/app/globals.css - OSTATECZNIE POPRAWIONA WERSJA STYLU (Amerykańska Pizzeria Premium - Dwa Akcenty) */
+
 @import "tailwindcss";
 @import "tw-animate-css";
 
@@ -47,74 +49,97 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  /* Deep Black Background #0a0a0a */
-  --background: #0a0a0a;
-  --foreground: oklch(0.95 0.01 90);
-  --card: oklch(0.18 0.02 20);
-  --card-foreground: oklch(0.95 0.01 90);
-  --popover: oklch(0.18 0.02 20);
-  --popover-foreground: oklch(0.95 0.01 90);
-  --primary: #facc15;
-  --primary-foreground: #0a0a0a;
-  --secondary: oklch(0.25 0.02 20);
-  --secondary-foreground: oklch(0.95 0.01 90);
-  --muted: oklch(0.22 0.02 20);
-  --muted-foreground: oklch(0.65 0.02 90);
-  /* Kebab Yellow Accent #facc15 */
-  --accent: #facc15;
-  --accent-foreground: #0a0a0a;
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(0.25 0.02 20);
-  --input: oklch(0.25 0.02 20);
-  --ring: #facc15;
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.18 0.02 20);
-  --sidebar-foreground: oklch(0.95 0.01 90);
-  --sidebar-primary: #facc15;
-  --sidebar-primary-foreground: #0a0a0a;
-  --sidebar-accent: oklch(0.25 0.02 20);
-  --sidebar-accent-foreground: oklch(0.95 0.01 90);
-  --sidebar-border: oklch(0.25 0.02 20);
-  --sidebar-ring: #facc15;
+  --radius: 0.625rem; /* Standardowy promień zaokrąglenia */
+  
+  /* Pizza Paradiso - American Premium Theme Colors (LIGHT MODE) */
+  --background: oklch(98% 0.01 90); /* Głęboki, ciepły kremowy beż */
+  --foreground: oklch(10% 0.03 80);  /* Bogaty, bardzo ciemny brąz/charcoal dla tekstu */
+  
+  --card: oklch(100% 0.00 0);       /* Czysta biel dla tła kart, aby lekko odróżnić od tła */
+  --card-foreground: oklch(10% 0.03 80);
+  
+  --popover: oklch(100% 0.00 0);
+  --popover-foreground: oklch(10% 0.03 80);
+  
+  --primary: oklch(50% 0.27 25);     /* Klasyczna Pizza Red - główny akcent (głęboka czerwień) */
+  --primary-foreground: oklch(98% 0.01 90); /* Jasny tekst na primary */
+  
+  --secondary: oklch(80% 0.15 85);   /* Drugi akcent - ciepły, musztardowy złoty (ser, retro) */
+  --secondary-foreground: oklch(10% 0.03 80); /* Ciemny tekst na secondary */
+  
+  --muted: oklch(92% 0.02 90);       /* Delikatny, jasny beżowy */
+  --muted-foreground: oklch(45% 0.03 80); /* Średni brązowo-szary */
+  
+  --accent: oklch(50% 0.27 25);      /* Akcent - taka sama czerwień jak primary dla spójności */
+  --accent-foreground: oklch(98% 0.01 90);
+  
+  --destructive: oklch(60% 0.25 20); /* Czerwony dla akcji destrukcyjnych */
+  --border: oklch(90% 0.01 90);      /* Subtelne, jasne obramowania */
+  --input: oklch(95% 0.01 90);       /* Jasne tło dla inputów */
+  --ring: oklch(50% 0.27 25);        /* Pierścień ostrości (taki sam jak accent/primary) */
+  
+  /* Chart colors - dostosowane do nowej palety */
+  --chart-1: oklch(50% 0.27 25);  /* Czerwień */
+  --chart-2: oklch(80% 0.15 85);  /* Musztardowy złoty */
+  --chart-3: oklch(40% 0.15 120); /* Zieleń oliwkowa */
+  --chart-4: oklch(65% 0.18 300); /* Ciepły fiolet */
+  --chart-5: oklch(75% 0.10 50);  /* Jasny brąz/karmel */
+
+  /* Sidebar colors - dostosowane do nowej palety */
+  --sidebar: oklch(100% 0.00 0);
+  --sidebar-foreground: oklch(10% 0.03 80);
+  --sidebar-primary: oklch(50% 0.27 25);
+  --sidebar-primary-foreground: oklch(98% 0.01 90);
+  --sidebar-accent: oklch(80% 0.15 85);
+  --sidebar-accent-foreground: oklch(10% 0.03 80);
+  --sidebar-border: oklch(90% 0.01 90);
+  --sidebar-ring: oklch(50% 0.27 25);
 }
 
 .dark {
-  --background: #0a0a0a;
-  --foreground: oklch(0.95 0.01 90);
-  --card: oklch(0.18 0.02 20);
-  --card-foreground: oklch(0.95 0.01 90);
-  --popover: oklch(0.18 0.02 20);
-  --popover-foreground: oklch(0.95 0.01 90);
-  --primary: #facc15;
-  --primary-foreground: #0a0a0a;
-  --secondary: oklch(0.25 0.02 20);
-  --secondary-foreground: oklch(0.95 0.01 90);
-  --muted: oklch(0.22 0.02 20);
-  --muted-foreground: oklch(0.65 0.02 90);
-  --accent: #facc15;
-  --accent-foreground: #0a0a0a;
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(0.25 0.02 20);
-  --input: oklch(0.25 0.02 20);
-  --ring: #facc15;
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.18 0.02 20);
-  --sidebar-foreground: oklch(0.95 0.01 90);
-  --sidebar-primary: #facc15;
-  --sidebar-primary-foreground: #0a0a0a;
-  --sidebar-accent: oklch(0.25 0.02 20);
-  --sidebar-accent-foreground: oklch(0.95 0.01 90);
-  --sidebar-border: oklch(0.25 0.02 20);
-  --sidebar-ring: #facc15;
+  /* Dark mode - bogaty, ciemny, ale nie czarny, z kontrastującymi jasnymi elementami */
+  --background: oklch(15% 0.02 80); /* Głęboki, ciemny brąz/charcoal */
+  --foreground: oklch(95% 0.01 90);  /* Jasny krem */
+  
+  --card: oklch(20% 0.02 80);       /* Ciemniejszy brąz dla tła kart */
+  --card-foreground: oklch(95% 0.01 90);
+  
+  --popover: oklch(20% 0.02 80);
+  --popover-foreground: oklch(95% 0.01 90);
+  
+  --primary: oklch(50% 0.27 25);     /* Akcent czerwieni */
+  --primary-foreground: oklch(98% 0.01 90);
+  
+  --secondary: oklch(40% 0.15 85);   /* Ciemniejszy, bogaty złoty musztardowy */
+  --secondary-foreground: oklch(90% 0.05 60);
+  
+  --muted: oklch(25% 0.04 70);       /* Ciemniejszy, stonowany brąz */
+  --muted-foreground: oklch(60% 0.03 80);
+  
+  --accent: oklch(50% 0.27 25);      /* Akcent czerwieni */
+  --accent-foreground: oklch(98% 0.01 90);
+  
+  --destructive: oklch(60% 0.25 20);
+  --border: oklch(30% 0.01 90);
+  --input: oklch(25% 0.01 90);
+  --ring: oklch(50% 0.27 25);
+  
+  /* Chart colors */
+  --chart-1: oklch(50% 0.27 25);
+  --chart-2: oklch(40% 0.15 85);
+  --chart-3: oklch(40% 0.15 120);
+  --chart-4: oklch(65% 0.18 300);
+  --chart-5: oklch(75% 0.10 50);
+
+  /* Sidebar colors */
+  --sidebar: oklch(20% 0.02 80);
+  --sidebar-foreground: oklch(95% 0.01 90);
+  --sidebar-primary: oklch(50% 0.27 25);
+  --sidebar-primary-foreground: oklch(98% 0.01 90);
+  --sidebar-accent: oklch(40% 0.15 85);
+  --sidebar-accent-foreground: oklch(90% 0.05 60);
+  --sidebar-border: oklch(30% 0.01 90);
+  --sidebar-ring: oklch(50% 0.27 25);
 }
 
 @layer base {

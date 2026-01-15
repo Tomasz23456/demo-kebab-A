@@ -1,21 +1,23 @@
+// Plik: src/app/o-nas/page.tsx
+
 import Link from "next/link"
 import { Navigation } from "@/components/navigation"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { ChefHat, Users, Award, Heart } from "lucide-react"
+import { ChefHat, Users, Award, Heart, Pizza } from "lucide-react" // Dodano ikonę Pizza
 
 const values = [
   {
-    icon: ChefHat,
-    title: "Pasja do grillowania",
+    icon: Pizza, // Zmieniono ikonę na Pizza
+    title: "Pasja do pizzy",
     description:
-      "Grillowanie to nie tylko nasza praca - to nasza pasja. Każde mięso jest starannie przygotowywane z najwyższą starannością, aby zapewnić Ci niezapomniane doświadczenie kulinarne. Stosujemy tradycyjne metody, które przekazywane są z pokolenia na pokolenie.",
+      "Pizza to nie tylko nasza praca - to nasza pasja. Każda pizza jest starannie przygotowywana z najwyższą starannością, aby zapewnić Ci niezapomniane doświadczenie kulinarne. Stosujemy tradycyjne metody włoskie i amerykańskie, przekazywane z pokolenia na pokolenie.",
   },
   {
     icon: Award,
-    title: "Tradycyjna receptura",
+    title: "Autentyczne receptury",
     description:
-      "Nasze przepisy mają swoje korzenie w autentycznej tradycji kuchni bliskowschodniej. Każdy sos, każda mieszanka przypraw jest wynikiem wieloletnich eksperymentów i doskonalenia. To połączenie tradycji z nowoczesnym podejściem do jakości.",
+      "Nasze przepisy mają swoje korzenie w autentycznej tradycji kuchni amerykańskiej i włoskiej. Każdy sos, każde ciasto jest wynikiem wieloletnich eksperymentów i doskonalenia. To połączenie tradycji z nowoczesnym podejściem do jakości.",
   },
   {
     icon: Heart,
@@ -27,7 +29,7 @@ const values = [
     icon: Users,
     title: "Tworzymy wspomnienia",
     description:
-      "Nie chodzi tylko o jedzenie - chodzi o tworzenie chwil, które zostają z Tobą na zawsze. Każde spotkanie przy naszym stole to okazja do budowania więzi, dzielenia się radością i doświadczania autentycznego smaku tradycji.",
+      "Nie chodzi tylko o jedzenie - chodzi o tworzenie chwil, które zostają z Tobą na zawsze. Każde spotkanie przy naszym stole to okazja do budowania więzi, dzielenia się radością i doświadczania autentycznego smaku.",
   },
 ]
 
@@ -43,15 +45,14 @@ export default function ONasPage() {
             O <span className="text-accent">nas</span>
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground text-pretty leading-relaxed">
-            Witamy w Kebab House - miejscu, gdzie tradycja spotyka się z pasją, a każde danie opowiada historię
-            autentycznego smaku.
+            Witamy w Pizza Paradiso - miejscu, gdzie autentyczny smak amerykańskiej pizzy spotyka się z polską gościnnością.
           </p>
         </div>
 
         <div className="aspect-[16/9] rounded-lg overflow-hidden mb-16 max-w-5xl mx-auto">
           <img
-            src="/images/kebab-house-kitchen-hero.jpg"
-            alt="Kebab House - nasza kuchnia"
+            src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=1600"
+            alt="Pizza Paradiso - nasza kuchnia"
             className="w-full h-full object-cover"
           />
         </div>
@@ -65,7 +66,7 @@ export default function ONasPage() {
               Nasza <span className="text-accent">historia</span>
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-              Poznaj historię Kebab House - od małej kuchni do miejsca, które łączy ludzi
+              Poznaj historię Pizza Paradiso - od rodzinnej pasji do ulubionej pizzerii
             </p>
           </div>
 
@@ -77,11 +78,11 @@ export default function ONasPage() {
                 <Card className="border-border bg-card h-full">
                   <CardContent className="p-8">
                     <div className="text-accent text-sm font-semibold mb-4">2018 - Początek</div>
-                    <h3 className="text-2xl font-bold mb-4 text-balance">Z marzenia do rzeczywistości</h3>
+                    <h3 className="text-2xl font-bold mb-4 text-balance">Z pasji do pizzy</h3>
                     <p className="text-muted-foreground leading-relaxed text-pretty">
-                      Kebab House powstało z marzenia o autentycznym smaku i prawdziwym doświadczeniu kulinarnym.
-                      Zaczęliśmy od małej kuchni, gdzie każde danie przygotowywaliśmy z największą starannością, dbając
-                      o każdy szczegół. Każdy kebab był przygotowywany z pasją i miłością do tradycji.
+                      Pizza Paradiso powstało z marzenia o przeniesieniu prawdziwego smaku amerykańskiej pizzy do Polski.
+                      Zaczęliśmy od rodzinnego przepisu i małej kuchni, gdzie każdą pizzę piekliśmy z największą starannością,
+                      dbając o każdy szczegół. Każdy kawałek to wynik pasji i miłości do kulinariów.
                     </p>
                   </CardContent>
                 </Card>
@@ -89,8 +90,8 @@ export default function ONasPage() {
               <div className="order-1 md:order-2">
                 <div className="aspect-[4/3] rounded-lg overflow-hidden">
                   <img
-                    src="/images/O-nas-1.png"
-                    alt="Początek Kebab House - mała kuchnia"
+                    src="/images/1onas.png"
+                    alt="Początek Pizza Paradiso - mała kuchnia"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -101,8 +102,8 @@ export default function ONasPage() {
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div className="aspect-[4/3] rounded-lg overflow-hidden">
                 <img
-                  src="/images/O-nas-2.png"
-                  alt="Wzrost Kebab House - lokalna społeczność"
+                  src="/images/2onas.png"
+                  alt="Wzrost Pizza Paradiso - lokalna społeczność"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -110,11 +111,11 @@ export default function ONasPage() {
                 <Card className="border-border bg-card h-full">
                   <CardContent className="p-8">
                     <div className="text-accent text-sm font-semibold mb-4">2020 - Rozwój</div>
-                    <h3 className="text-2xl font-bold mb-4 text-balance">Wzrost i zaufanie</h3>
+                    <h3 className="text-2xl font-bold mb-4 text-balance">Rosnąca popularność</h3>
                     <p className="text-muted-foreground leading-relaxed text-pretty">
-                      Dzięki wsparciu naszej lokalnej społeczności i zaangażowaniu całego zespołu, Kebab House stało
-                      się miejscem, do którego wracają klienci nie tylko po pyszne jedzenie, ale także po atmosferę,
-                      która sprawia, że czują się jak w domu. Każdy klient to dla nas przyjaciel.
+                      Dzięki wsparciu naszej lokalnej społeczności i zaangażowaniu całego zespołu, Pizza Paradiso stało
+                      się miejscem, do którego wracają klienci nie tylko po wyborną pizzę, ale także po atmosferę,
+                      która sprawia, że czują się jak w domu. Każdy kawałek to smak radości i zadowolenia.
                     </p>
                   </CardContent>
                 </Card>
@@ -127,10 +128,10 @@ export default function ONasPage() {
                 <Card className="border-border bg-card h-full">
                   <CardContent className="p-8">
                     <div className="text-accent text-sm font-semibold mb-4">2024 - Dzisiaj</div>
-                    <h3 className="text-2xl font-bold mb-4 text-balance">Tworzenie wspomnień</h3>
+                    <h3 className="text-2xl font-bold mb-4 text-balance">Ulubiona pizzeria</h3>
                     <p className="text-muted-foreground leading-relaxed text-pretty">
                       Naszym celem jest nie tylko dostarczenie wyśmienitego posiłku, ale stworzenie doświadczenia, które
-                      łączy ludzi i buduje wspomnienia. Każde danie to historia pasji, tradycji i dbałości o najwyższą
+                      łączy ludzi i buduje wspomnienia. Każda pizza to historia pasji, tradycji i dbałości o najwyższą
                       jakość. Każdego dnia dążymy do doskonałości, byście mogli cieszyć się najlepszym smakiem.
                     </p>
                   </CardContent>
@@ -139,8 +140,8 @@ export default function ONasPage() {
               <div className="order-1 md:order-2">
                 <div className="aspect-[4/3] rounded-lg overflow-hidden">
                   <img
-                    src="/images/O-nas-3.png"
-                    alt="Kebab House dzisiaj - tworzenie wspomnień"
+                    src="/images/3onas.png"
+                    alt="Pizza Paradiso dzisiaj - tworzenie wspomnień"
                     className="w-full h-full object-cover"
                   />
                 </div>
@@ -157,7 +158,7 @@ export default function ONasPage() {
             Nasze <span className="text-accent">wartości</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            To, co wyróżnia Kebab House, to nasze zaangażowanie w to, co robimy i dbałość o każdy detal
+            To, co wyróżnia Pizza Paradiso, to nasze zaangażowanie w to, co robimy i dbałość o każdy detal
           </p>
         </div>
 
@@ -185,8 +186,8 @@ export default function ONasPage() {
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="aspect-[4/3] overflow-hidden">
               <img
-                src="/images/CTA.png"
-                alt="Nasze menu"
+                src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&q=80&w=1200"
+                alt="Nasze menu - Pizza Paradiso"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -195,8 +196,7 @@ export default function ONasPage() {
                 Gotowy na <span className="text-accent">smakową podróż</span>?
               </h2>
               <p className="text-lg text-muted-foreground mb-8 text-pretty leading-relaxed">
-                Przejrzyj nasze bogate menu i odkryj smaki, które znamy już od lat. Od tradycyjnych kebabów po świeże
-                sałatki - mamy coś dla każdego. Zamów online lub odwiedź nas osobiście!
+                Przejrzyj nasze bogate menu i odkryj smaki, które znamy już od lat. Od klasycznych pizz po świeże sałatki - mamy coś dla każdego. Zamów online lub odwiedź nas osobiście!
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">

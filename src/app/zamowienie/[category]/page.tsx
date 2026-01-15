@@ -1,3 +1,5 @@
+// Plik: src/app/menu/[categoryID]/page.tsx
+
 "use client"
 
 import Link from "next/link"
@@ -22,8 +24,8 @@ export default function CategoryPage() {
         <main className="max-w-7xl mx-auto px-4 py-12 md:py-16">
           <div className="text-center">
             <h1 className="text-4xl font-bold mb-4">Kategoria nie znaleziona</h1>
-            <Link href="/zamowienie" className="text-accent hover:underline">
-              Powrót do kategorii
+            <Link href="/menu" className="text-accent hover:underline"> {/* Zmieniono /zamowienie na /menu */}
+              Powrót do menu
             </Link>
           </div>
         </main>
@@ -37,11 +39,11 @@ export default function CategoryPage() {
 
       <main className="max-w-7xl mx-auto px-4 py-12 md:py-16">
         <Link
-          href="/zamowienie"
+          href="/menu" // Zmieniono /zamowienie na /menu
           className="inline-flex items-center text-sm text-muted-foreground hover:text-accent mb-8 transition-colors"
         >
           <ChevronLeft className="h-4 w-4 mr-1" />
-          Powrót do kategorii
+          Powrót do menu
         </Link>
 
         <div className="mb-12">

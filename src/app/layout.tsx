@@ -1,3 +1,5 @@
+// Plik: src/app/layout.tsx
+
 import type React from "react"
 import type { Metadata } from "next"
 import { Inter } from "next/font/google"
@@ -7,12 +9,13 @@ import { AuthProvider } from "@/contexts/auth-context"
 import { Footer } from "@/components/footer"
 import { FloatingCartButton } from "@/components/floating-cart-button"
 import "./globals.css"
+import { RESTAURANT_CONFIG } from "@/config/restaurant" // Dodaj import
 
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Kebab House - Zamów Online",
-  description: "Profesjonalna restauracja kebab. Zamów swoje ulubione dania online.",
+  title: `${RESTAURANT_CONFIG.name} - Pizza Amerykańska Online`, // Zmieniony tytuł
+  description: `Najlepsza pizzeria amerykańska w Polsce. Zamów swoją ulubioną pizzę online z ${RESTAURANT_CONFIG.name}.`, // Zmieniony opis
   generator: "v0.app",
   icons: {
     icon: [

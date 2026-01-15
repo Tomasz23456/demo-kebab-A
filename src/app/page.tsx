@@ -1,3 +1,5 @@
+// Plik: src/app/page.tsx
+
 import Link from "next/link"
 import { Navigation } from "@/components/navigation"
 import { Button } from "@/components/ui/button"
@@ -5,7 +7,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { RestaurantStatus } from "@/components/restaurant-status"
 import {
   ArrowRight,
-  ChefHat,
+  ChefHat, // Pozostawiłem ikony, bo są dość uniwersalne
   Sparkles,
   Heart,
   CreditCard,
@@ -19,19 +21,19 @@ import {
 
 const whyUsFeatures = [
   {
-    icon: ChefHat,
-    title: "Świeże mięso",
-    description: "Codziennie przygotowujemy mięso z najlepszych składników, dbając o najwyższą jakość każdego dania.",
+    icon: ChefHat, // Można zmienić ikonę na bardziej "pizzową", np. Pizza, ale ChefHat pasuje
+    title: "Świeże składniki",
+    description: "Codziennie używamy tylko najświeższych warzyw, najwyższej jakości mięs i włoskich serów.",
   },
   {
     icon: Sparkles,
-    title: "Własne sosy",
-    description: "Nasze sosy są przygotowywane według tradycyjnej receptury - tajemnicą smaku jest sekretna mieszanka przypraw.",
+    title: "Sekretne receptury",
+    description: "Nasze ciasto i sosy są przygotowywane według autorskich, tradycyjnych receptur, które zachwycą każdego.",
   },
   {
     icon: Heart,
-    title: "Z pasją i tradycją",
-    description: "Każde danie przygotowujemy z dbałością o detale, kultywując tradycję i dodając własną pasję do gotowania.",
+    title: "Z pasją do pizzy",
+    description: "Każdą pizzę pieczemy z dbałością o detale, kultywując pasję do doskonałego smaku i jakości.",
   },
 ]
 
@@ -47,10 +49,10 @@ export default function Home() {
             <RestaurantStatus />
           </div>
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-6 text-balance">
-            Najlepszy <span className="text-accent">kebab</span> w mieście
+            Najlepsza <span className="text-accent">pizza</span> w mieście
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-6 max-w-2xl mx-auto text-pretty">
-            Odkryj prawdziwy smak tradycji. Świeże składniki, własne sosy i pasja w każdym kęsie.
+            Odkryj prawdziwy smak Ameryki w sercu Polski. Chrupiące ciasto, bogate składniki i niezapomniane doznania.
           </p>
 
           {/* Payment Methods Info */}
@@ -98,7 +100,7 @@ export default function Home() {
                   Dostawa pod wskazany <span className="text-accent">adres</span>
                 </h2>
                 <p className="text-muted-foreground text-lg text-pretty">
-                  Zamów online i ciesz się najlepszym kebabem prosto pod Twoje drzwi. Dostarczamy świeże dania w
+                  Zamów online i ciesz się najlepszą pizzą prosto pod Twoje drzwi. Dostarczamy świeże dania w
                   całym mieście.
                 </p>
               </div>
@@ -131,9 +133,9 @@ export default function Home() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="text-2xl font-bold mb-2 text-balance">5-ty kebab gratis</h3>
+                  <h3 className="text-2xl font-bold mb-2 text-balance">Co 5. pizza gratis!</h3>
                   <p className="text-muted-foreground text-pretty leading-relaxed">
-                    Zaloguj się do swojego konta i po 4 zamówionych kebabach, piąty otrzymasz za darmo! Akumuluj
+                    Zaloguj się do swojego konta i po 4 zamówionych pizzach, piątą otrzymasz za darmo! Akumuluj
                     punkty i oszczędzaj.
                   </p>
                 </div>
@@ -169,7 +171,7 @@ export default function Home() {
             Dlaczego <span className="text-accent">my</span>?
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            W Kebab House łączymy tradycję z pasją, aby dostarczyć Ci niezapomniane wrażenia smakowe
+            W Pizza Paradiso łączymy prawdziwie amerykański smak z polską gościnnością, by dostarczyć Ci niezapomniane wrażenia.
           </p>
         </div>
 
@@ -198,7 +200,7 @@ export default function Home() {
             Opinie naszych <span className="text-accent">gości</span>
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Zobacz, co mówią o nas nasi klienci
+            Zobacz, co mówią o nas miłośnicy pizzy
           </p>
         </div>
 
@@ -211,12 +213,12 @@ export default function Home() {
                 ))}
               </div>
               <p className="text-muted-foreground mb-4 text-pretty leading-relaxed">
-                "Najlepszy kebab w całym mieście! Świeże mięso, pyszne sosy i zawsze szybka obsługa. Jestem stałym
-                klientem od roku i nigdy się nie zawiodłem."
+                "Absolutnie najlepsza pizza w Warszawie! Chrupiące ciasto, idealne proporcje składników i ten ser...
+                Jestem stałym klientem od otwarcia i nigdy się nie zawiodłem."
               </p>
               <div>
                 <p className="font-semibold">Anna K.</p>
-                <p className="text-sm text-muted-foreground">Stały klient</p>
+                <p className="text-sm text-muted-foreground">Miłośniczka pizzy</p>
               </div>
             </CardContent>
           </Card>
@@ -229,8 +231,8 @@ export default function Home() {
                 ))}
               </div>
               <p className="text-muted-foreground mb-4 text-pretty leading-relaxed">
-                "Pierwszy raz zamawiałem i jestem pod wrażeniem! Duże porcje, wszystko świeże i dostawa punktualna.
-                Na pewno będę zamawiał częściej."
+                "Pierwszy raz zamawiałem i jestem pod wrażeniem! Duże, sycące pizze, wszystko świeże i dostawa punktualna.
+                Na pewno będę zamawiał częściej, a zwłaszcza tę z pepperoni!"
               </p>
               <div>
                 <p className="font-semibold">Marcin W.</p>
@@ -247,12 +249,12 @@ export default function Home() {
                 ))}
               </div>
               <p className="text-muted-foreground mb-4 text-pretty leading-relaxed">
-                "Rewelacyjne! Własne sosy to jest to! Kebab w bułce zawsze idealnie przygotowany, a obsługa bardzo
-                miła. Polecam wszystkim!"
+                "Rewelacyjne! Sos pomidorowy to jest to! Pizza Capricciosa zawsze idealnie wypieczona, a obsługa bardzo
+                miła. Polecam wszystkim, którzy szukają prawdziwie amerykańskiego smaku!"
               </p>
               <div>
                 <p className="font-semibold">Katarzyna M.</p>
-                <p className="text-sm text-muted-foreground">Zadowolony klient</p>
+                <p className="text-sm text-muted-foreground">Zadowolona klientka</p>
               </div>
             </CardContent>
           </Card>
@@ -265,8 +267,8 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="aspect-[4/3] overflow-hidden bg-muted">
               <img
-                src="/images/CTA.png"
-                alt="Kebab House - menu i zamówienia"
+                src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&q=80&w=1200"
+                alt="Pizza Paradiso - menu i zamówienia"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -275,7 +277,7 @@ export default function Home() {
                 Gotowy na <span className="text-accent">smakową podróż</span>?
               </h2>
               <p className="text-lg text-muted-foreground mb-8 text-pretty">
-                Przejrzyj nasze menu i zamów swoje ulubione dania. Dostarczamy świeżość i smak prosto do Ciebie.
+                Przejrzyj nasze menu i zamów swoją ulubioną pizzę. Dostarczamy świeżość i smak prosto do Ciebie.
               </p>
               <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
                 <Link href="/menu">

@@ -1,8 +1,10 @@
+// Plik: src/app/menu/page.tsx - PRZYWRÓCONA WERSJA (Statyczna lista menu)
+
 import Link from "next/link"
 import { Navigation } from "@/components/navigation"
 import { Card, CardContent } from "@/components/ui/card"
 import { Separator } from "@/components/ui/separator"
-import { menuCategories } from "./menu-data"
+import { menuCategories } from "./menu-data" // menuCategories zaktualizowane o pizze
 
 export default function MenuPage() {
   return (
@@ -15,7 +17,7 @@ export default function MenuPage() {
             Nasze <span className="text-accent">Menu</span>
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Przejrzyj naszą pełną ofertę produktów podzieloną na kategorie
+            Przejrzyj naszą pełną ofertę pysznych pizz i dodatków
           </p>
         </div>
 
@@ -39,7 +41,7 @@ export default function MenuPage() {
                     {category.items.map((item) => (
                       <div
                         key={item.id}
-                        className="flex items-start justify-between gap-4 py-2 hover:bg-accent/5 rounded-md px-2 -mx-2 transition-colors"
+                        className="flex items-start justify-between gap-4 py-2 rounded-md px-2 -mx-2" // Usunięto hover effect i transition
                       >
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center gap-2 mb-1">

@@ -1,9 +1,11 @@
+// Plik: src/app/zamowienie/page.tsx - ZMODYFIKOWANA WERSJA
+
 import Link from "next/link"
 import { Navigation } from "@/components/navigation"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { ChevronRight, ShoppingBag } from "lucide-react"
-import { menuCategories } from "@/app/menu/menu-data"
+import { menuCategories } from "@/app/menu/menu-data" 
 
 export default function ZamowieniePage() {
 
@@ -17,7 +19,7 @@ export default function ZamowieniePage() {
             Zamów <span className="text-accent">online</span>
           </h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-            Wybierz kategorię i dodaj produkty do koszyka
+            Wybierz kategorię i dodaj swoje ulubione pizze do koszyka
           </p>
         </div>
 
@@ -25,24 +27,26 @@ export default function ZamowieniePage() {
           {menuCategories.map((category) => {
             const Icon = category.icon
             return (
-              <Link key={category.id} href={`/zamowienie/${category.id}`}>
+              <Link key={category.id} href={`/menu/${category.id}`}> 
                 <Card className="group overflow-hidden transition-all hover:shadow-lg hover:border-accent/50 h-full">
                   <div className="aspect-[4/3] overflow-hidden bg-muted">
                     <img
                       src={
-                        category.id === "kebab"
-                          ? "/images/kebab-na-talerzu.png"
-                          : category.id === "tortilla"
-                            ? "/images/category-tortilla.jpg"
-                            : category.id === "box"
-                              ? "/images/kebab-box-1.png"
-                              : category.id === "salatki"
-                                ? "/images/category-salad.jpg"
-                                : category.id === "zestawy"
-                                  ? "/images/category-set.jpg"
-                                  : category.id === "napoje"
-                                    ? "/images/category-drinks.jpg"
-                                    : "/images/category-sides.jpg"
+                        category.id === "pizza"
+                          ? "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=800"
+                          : category.id === "premium-pizza"
+                            ? "https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&q=80&w=800"
+                          : category.id === "wrapy-calzone"
+                            ? "/images/wrapy.jpg"
+                          : category.id === "lunch-box"
+                            ? "/images/lunch-boxy.png"
+                          : category.id === "salatki"
+                            ? "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=80&w=800"
+                          : category.id === "zestawy-rodzinne"
+                            ? "/images/zestaw-rodzinny.png"
+                          : category.id === "napoje"
+                            ? "/images/napoje.png"
+                          : "/images/dodatki.png"
                       }
                       alt={category.name}
                       className="w-full h-full object-cover transition-transform group-hover:scale-105"
